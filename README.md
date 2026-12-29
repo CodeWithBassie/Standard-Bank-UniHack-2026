@@ -24,14 +24,12 @@ improve healthcare accessibility in underserved and low-connectivity communities
 Some features were explored as part of the hackathon prototype and may require further development.
 
 ## Technology Stack and Exposure
-
-| Technology      | Purpose |
-| AWS Lambda      | Serverless backend functionality |
-| Amazon          |API Gateway & management |
-| Amazon DynamoDB | NoSQL database |
-| Amazon S3       | Cloud storage |
-| Amazon Bedrock  | Generative AI and symptom assessment workflows |
-| GitHub          | Version control and collaboration |
+AWS Lambda - Serverless backend functionality.
+Amazon - API Gateway & management.
+Amazon DynamoDB - NoSQL database.
+Amazon S3 - Cloud storage.
+Amazon Bedrock - Generative AI and symptom assessment workflows.
+GitHub - Version control and collaboration.
 
 ## Skills Developed
 - Cloud computing and serverless architecture
@@ -44,11 +42,11 @@ Some features were explored as part of the hackathon prototype and may require f
 - Design thinking and problem-solving
 
 ## Project Information
-- **Event:* Standard Bank UniHack 2026
-- **Date:* April 2026
-- **Project Type:* Collaborative hackathon project
-- **Category:* HealthTech, Artificial Intelligence and Cloud Computing
-- **Status:* Hackathon prototype
+- *Event:* Standard Bank UniHack 2026
+- *Date:* April 2026
+- *Project Type:* Collaborative hackathon project
+- *Category:* HealthTech, Artificial Intelligence and Cloud Computing
+- *Status:* Hackathon prototype
 
 ## Acknowledgements
 - ImpiloCare was developed collaboratively by our hackathon team during Standard Bank UniHack 2026.
